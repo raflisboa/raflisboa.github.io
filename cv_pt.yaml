@@ -1,0 +1,198 @@
+# Fonte única da verdade (PT-BR) — formato compatível com RenderCV (https://rendercv.com/)
+# URL canônica definida: https://raflisboa.github.io/
+# Foco de posicionamento: DevSecOps
+# Consolidado em 2026-12-22 a partir de: LinkedIn, Indeed, Lattes, Credly, GitHub e sites pessoais.
+# PRIVACIDADE: telefone, CEP/endereço e data de nascimento NÃO foram incluídos aqui.
+
+cv:
+  name: Rafael Lisboa # TODO: confirmar "Rafael Lisboa" vs "Rafael Alexandre Lisboa"
+  label: DevSecOps | DevOps & Infraestrutura | Segurança da Informação
+  location: Campinas, SP, Brasil
+  email: rafael.lisboa0@gmail.com
+  # phone: "+55 19 XXXXX-XXXX" # Preencher apenas localmente se não for publicar este arquivo
+  website: https://raflisboa.github.io/
+  social_networks:
+    - network: LinkedIn
+      username: raflisboa
+    - network: GitHub
+      username: raflisboa
+
+  sections:
+    resumo:
+      - >-
+        Profissional de TI e Eletrônica com mais de 20 anos de experiência em resolução de problemas
+        complexos, com foco atual em **DevSecOps**, infraestrutura (Linux e Windows), automação de
+        pipelines CI/CD e Segurança da Informação. Atualmente atua como DevOps (Analista de Projetos)
+        na Facti e cursa Pós-graduação em Segurança da Informação (Anhembi Morumbi). Reúne base
+        sólida em Cloud (AWS validada até 2028, Azure e Google Cloud), fundamentos de cibersegurança
+        (SC-900, Cisco Network Defense & Endpoint Security), testes/QA e documentação técnica, além
+        de vivência industrial em homologação de hardware/software e sistemas embarcados.
+
+    experiencia:
+      - company: Facti (Fundação de Apoio à Capacitação em Tecnologia da Informação) # TODO: confirmar "em TI" vs "e Informação"
+        position: Analista de Projetos (atuação como DevOps / Infraestrutura) # TODO: alinhar com "Analista de Processos" no cabeçalho do Lattes
+        location: Campinas, SP, Brasil
+        start_date: 2021-05
+        end_date: present
+        highlights:
+          - Manutenção e monitoramento de servidores Linux e Windows e implantação de pipelines de CI/CD com GitLab Runner.
+          - Adoção de boas práticas de versionamento (Git/GitLab), documentação técnica, mapeamento de processos e melhoria contínua de confiabilidade operacional.
+          - Execução e apoio a testes de software (unitários, manuais e regressivos) integrados ao fluxo de entrega (Scrum).
+          - Desenvolvimento web (JavaScript, Node.js, HTML5, CSS3, Bootstrap, MongoDB, MySQL) e análise de dados em Python (pandas, numpy, matplotlib, nltk, K-Means, WordCloud).
+          - Atuação complementar na frente educacional com suporte técnico a alunos e plataformas online de ensino.
+
+      - company: SENAI — Serviço Nacional de Aprendizagem Industrial
+        position: Instrutor de Formação Profissional (cursos FIC)
+        location: Campinas, SP, Brasil
+        start_date: 2022-07
+        end_date: 2024-01
+        highlights:
+          - Instrutor em cursos de Formação Inicial e Continuada (FIC) em TI, com foco em Computação em Nuvem (Cloud Computing).
+          - Alcance comprovado via Credly (Skillable) de mais de 100 alunos e 10 turmas ministradas (2023).
+
+      - company: Foxconn PCEBG Electronics
+        position: Analista de Sistemas — Engenharia
+        location: Jundiaí, SP, Brasil
+        start_date: 2018-06 # TODO: confirmar 2018-06 (LinkedIn) vs 2018-07 (Indeed)
+        end_date: 2021-03
+        highlights:
+          - Desenvolvimento de software para homologação de hardware e software, com foco em automação, confiabilidade de testes e controle de versionamento.
+          - Instalação de equipamentos (Jigs) de homologação em linha e gravação/controle de versão de firmware (sistemas embarcados).
+          - Liderança de atividades de introdução de novos produtos (NPI), documentação de procedimentos (SOPs), análise estatística de falhas e projetos de redução de custo.
+
+      - company: Foxconn PCEBG Electronics
+        position: Técnico de Reparos Sênior | Técnico em Eletrônica
+        location: Jundiaí, SP, Brasil
+        start_date: 2008-01
+        end_date: 2018-06 # TODO: confirmar 2018-06 (LinkedIn) vs 2018-07 (Indeed)
+        highlights:
+          - Análise de falhas em placas-mãe (desktop, notebook, servidores, workstations e placas gráficas) com osciloscópio, multímetro, frequencímetro, datasheets e esquemas elétricos.
+          - Compilação e análise de dados de falhas (cliente e fábrica), KPIs e relatórios de causa raiz para controle de qualidade em manufatura.
+          - Edição e análise de scripts Batch de teste; operação e treinamento em ferramentas auxiliares (VRS - Versis, OSV+ Intel) e componentes de alto custo (CPUs e chipsets).
+          - Visitas técnicas in loco, RMA, documentação técnica, treinamento e liderança de técnicos em eletrônica.
+
+      - company: Foxconn PCEBG Electronics
+        position: Operador de Manufatura
+        location: Jundiaí, SP, Brasil
+        start_date: 2007-08
+        end_date: 2007-12
+        highlights:
+          - Execução de testes funcionais (FCT e EBT) e de circuito integrado (ICT) em placas-mãe para garantia de qualidade em linha.
+
+      - company: Motorola Mobility
+        position: Operador de Manufatura
+        location: Jaguariúna, SP, Brasil
+        start_date: 2004-01
+        end_date: 2006-06
+        highlights:
+          - Montagem, desmontagem, testes funcionais e inspeção visual detalhada de celulares para garantia de qualidade.
+
+    formacao:
+      - institution: Universidade Anhembi Morumbi
+        area: Segurança da Informação
+        degree: Pós-graduação Lato Sensu (Especialização)
+        start_date: 2026-12
+        end_date: 2027-07
+        highlights:
+          - Em andamento.
+
+      - institution: Fatec Campinas — Faculdade de Tecnologia de Campinas
+        area: Gestão da Tecnologia da Informação
+        degree: Tecnólogo
+        location: Campinas, SP, Brasil
+        start_date: 2017-01
+        end_date: 2019-12
+        highlights:
+          - "TCC: \"Crowdfunding x Jogos Eletrônicos: uma análise do financiamento coletivo como alternativa econômica para os games no Brasil.\" Orientador: Pedro Domingos Antoniolli."
+
+      - institution: Instituto Federal de São Paulo — IFSP (Campus Campinas)
+        area: Análise e Desenvolvimento de Sistemas
+        degree: Superior (incompleto / interrompido)
+        location: Campinas, SP, Brasil
+        start_date: 2013-01
+        end_date: 2015-12 # TODO: confirmar 2015 (LinkedIn/Lattes) vs 2016-06 (Indeed)
+
+      - institution: ESATEC Educacional
+        area: Eletrônica
+        degree: Técnico (Nível Médio)
+        location: Campinas, SP, Brasil
+        start_date: 2011-01
+        end_date: 2012-12
+
+      - institution: SENAI "Prof. Dr. Euryclides de Jesus Zerbini"
+        area: Eletrônica — Sistema de Aquisição de Dados
+        degree: Técnico
+        location: Campinas, SP, Brasil
+        start_date: 2006-01
+        end_date: 2007-12
+
+    certificacoes:
+      # Priorizadas para DevSecOps (verificadas via Credly: https://www.credly.com/users/rafael-lisboa)
+      - bullet: "**Continuous Integration & Continuous Delivery (CI/CD)** — IBM / Coursera (2026-08)"
+      - bullet: "**DevOps Essentials** — IBM / Coursera (2024-12)"
+      - bullet: "**Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** — Microsoft (2023-04)"
+      - bullet: "**Network Defense** (2025-04) & **Endpoint Security** (2024-09) — Cisco Networking Academy"
+      - bullet: "**AWS Certified Cloud Practitioner** — AWS (emitida 2022-08, **válida até 2028-03**)"
+      - bullet: "**Microsoft Certified: Azure Fundamentals (AZ-900)** (2022-11), **Azure Data (DP-900)** (2023-02) & **Azure AI (AI-900)** (2023-03)"
+      - bullet: "**Perform Foundational Infrastructure Tasks in Google Cloud** — Google Cloud (LinkedIn)" # TODO: conferir data
+      - bullet: "**Cybersecurity Essentials** — Cisco (2023-09) | **AWS Cloud Quest: Cloud Practitioner** (2025-03)"
+      # Histórico de segurança expirado (bom para Lattes/contexto):
+      # - Fortinet Certified Fundamentals Cybersecurity (2023-08 a 2025-08)
+      # - LGPDF — Fundamentos na LGPD, CertiProf (2022-08 a 2024-08)
+      # - AWS Academy Certified Educator (2023-10 a 2025-10)
+
+    competencias:
+      - label: DevSecOps, Cloud & Segurança
+        details: CI/CD (GitLab Runner), Linux (Ubuntu), Windows Server, Segurança da Informação, Cibersegurança (Network Defense, Endpoint Security), Identidade & Compliance (SC-900), AWS, Microsoft Azure, Google Cloud, Git/GitLab, LLMOps
+      - label: Automação, Desenvolvimento & Dados
+        details: Python, Flask, REST APIs, Shell Script, PowerShell, Batch Script, JavaScript, Node.js, C#, HTML5, CSS3, SQL, MySQL, MongoDB, VBA, Análise de Dados (pandas, numpy, matplotlib, nltk, K-Means)
+      - label: Qualidade, Processos & Governança
+        details: Testes de Software (Unitário, Manual, Regressão), QA, Documentação Técnica, Mapeamento de Processos, Scrum/Agile, ITIL
+      - label: Eletrônica & Hardware
+        details: Homologação HW/SW, Firmware/Sistemas Embarcados, Análise de Falhas em Placas-Mãe, Arduino, Raspberry Pi
+
+    projetos_em_destaque:
+      - name: ci-cd-final-project
+        date: 2026-07
+        summary: "[Projeto final de CI/CD em Python](https://github.com/raflisboa/ci-cd-final-project)"
+        highlights:
+          - "TODO: adicionar 1 linha com pipeline/ferramentas e controles de qualidade/segurança."
+      - name: api-rest-aluno-1433
+        date: 2026-12
+        summary: "[API REST stateless em Flask — Lab 1 de Computação em Nuvem](https://github.com/raflisboa/api-rest-aluno-1433)"
+      - name: lapPI
+        date: 2025-05
+        summary: "[Laptop de baixo custo baseado em Raspberry Pi Zero W](https://github.com/raflisboa/lapPI)"
+      - name: grandeLista
+        date: 2023-02
+        summary: "[Lista curada de links úteis para desenvolvimento de software](https://github.com/raflisboa/grandeLista)"
+
+    idiomas:
+      - label: Português
+        details: Nativo
+      - label: Inglês
+        details: "Intermediário / Profissional (TODO: padronizar TOEIC Bridge [LinkedIn] vs TOEFL ITP B1 [Indeed/sites])"
+      - label: Espanhol
+        details: Básico
+
+    links_publicos:
+      - bullet: "Portfólio: https://raflisboa.github.io/"
+      - bullet: "LinkedIn: https://www.linkedin.com/in/raflisboa/"
+      - bullet: "GitHub: https://github.com/raflisboa"
+      - bullet: "Credly: https://www.credly.com/users/rafael-lisboa"
+      - bullet: "Lattes: http://lattes.cnpq.br/1317910056605705"
+      - bullet: "Indeed: https://my.indeed.com/p/rafaela-mveerzi"
+      - bullet: "Stack Overflow: https://stackoverflow.com/users/8920024/rafael-lisboa"
+      - bullet: "DEV.to: https://dev.to/raflisboa"
+
+design:
+  theme: classic
+  page:
+    size: a4
+    top_margin: 1.4cm
+    bottom_margin: 1.4cm
+    left_margin: 1.4cm
+    right_margin: 1.4cm
+
+locale:
+  language: portuguese
