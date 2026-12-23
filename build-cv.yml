@@ -1,0 +1,45 @@
+name: Gerar PDFs do Currículo (RenderCV)
+
+on:
+  push:
+    branches: ["master"]
+    paths:
+      - "cv_pt.yaml"
+      - "cv_en.yaml"
+      - ".github/workflows/build-cv.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-cv:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar RenderCV
+        run: pip install "rendercv[full]"
+
+      - name: Gerar PDFs (PT-BR e EN)
+        run: |
+          rendercv render cv_pt.yaml --pdf-path ./cv_pt.pdf
+          rendercv render cv_en.yaml --pdf-path ./cv_en.pdf
+
+      - name: Publicar PDFs atualizados no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cv_pt.pdf cv_en.pdf
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração nos PDFs."
+          else
+            git commit -m "chore: atualiza cv_pt.pdf e cv_en.pdf via RenderCV"
+            git push
+          fi
