@@ -1,20 +1,32 @@
-### Hello there! 👋 I'm Rafael.
-#### A Developer, Electronic Technician, and System Analyst.
-![A Developer, Electronic Technician, and System Analyst.](https://raflisboa.github.io/banner.png)
+# Currículo Unificado — Opção C (Híbrido Leve)
 
-Welcome to my GitHub repository, where you'll find projects I've created and other ventures linked to me.
+Repositório pessoal para manter o currículo em uma **única fonte da verdade** (`cv_pt.yaml` e `cv_en.yaml`) e sincronizar LinkedIn, Indeed, Lattes, GitHub e site pessoal.
 
-You can also explore my personal portfolio website: raflisboa.github.io/cv/.
+## Estrutura dos arquivos
 
-Proficient in: C#, HTML5, Javascript, CSS, SQL, VBA, Batch Script, Shell Script, Cloud Computing, AWS, Microsoft Azure.
+* `cv_pt.yaml` — Fonte mestre em português (formato RenderCV).
 
-- 🔭 Currently, I'm immersed in Cloud Computing-related endeavors.
-- 🌱 I'm in the process of mastering Python, advancing with Javascript, and honing my Software Testing Strategy skills.
-- 👯 I'm enthusiastic about collaborating on Open Source projects.
-- 📫 Let's connect: rafael.lisboa0@gmail.com
-- 😄 Pronouns: He/Him
+* `cv_en.yaml` — Fonte mestre em inglês (formato RenderCV).
 
+* `cv_pt.pdf` / `cv_en.pdf` — Versões em PDF prontas para envio.
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/raflisboa)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/raflisboa/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg' alt='twitter' height='40'>](https://twitter.com/raf_lisboa)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/stackoverflow.svg' alt='stackoverflow' height='40'>](https://stackoverflow.com/users/https://stackexchange.com/users/12220953/rafael-lisboa)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/reddit.svg' alt='Reddit' height='40'>](https://www.reddit.com/user/raf_lisboa)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/icloud.svg' alt='website' height='40'>](https://stackexchange.com/users/12220953/rafael-lisboa)  
+* `SYNC.md` — Auditoria de divergências e checklist de atualização por plataforma.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=raflisboa)](https://github.com/anuraghazra/github-readme-stats)
+* `github_profile_readme.md` — Modelo para o repositório especial `raflisboa/raflisboa`.
+
+## Fluxo de atualização
+
+1. Edite apenas `cv_pt.yaml` e `cv_en.yaml`.
+
+2. Gere os novos PDFs com o RenderCV:
+
+```
+pip install "rendercv[full]"
+rendercv render cv_pt.yaml
+rendercv render cv_en.yaml
+
+```
+
+3. Use o `SYNC.md` como checklist para replicar mudanças em LinkedIn, Indeed, Lattes e no site (`https://raflisboa.github.io`).
+
+4. Para auditorias futuras, exporte o PDF do LinkedIn, Indeed e Lattes e peça um *diff* semântico contra `cv_pt.yaml`.
