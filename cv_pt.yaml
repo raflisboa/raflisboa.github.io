@@ -6,7 +6,7 @@
 
 cv:
   name: Rafael Lisboa # TODO: confirmar "Rafael Lisboa" vs "Rafael Alexandre Lisboa"
-  headline: DevSecOps | DevOps & Infraestrutura | Segurança da Informação
+  headline: DevSecOps | Infraestrutura | Segurança da Informação
   location: Campinas, SP, Brasil
   email: rafael.lisboa0@gmail.com
   # phone: "+55 19 XXXXX-XXXX" # Preencher apenas localmente se não for publicar este arquivo
@@ -20,9 +20,9 @@ cv:
   sections:
     resumo:
       - >-
-        Profissional de TI e Eletrônica com mais de 20 anos de experiência em resolução de problemas
+        Profissional de TI, com background em Eletrônica e mais de 20 anos de experiência em resolução de problemas
         complexos, com foco atual em **DevSecOps**, infraestrutura (Linux e Windows), automação de
-        pipelines CI/CD e Segurança da Informação. Atualmente atua como DevOps (Analista de Projetos)
+        pipelines CI/CD e Segurança da Informação. Atualmente atua em DevSecOps (Analista de Projetos)
         na Facti e cursa Pós-graduação em Segurança da Informação (Anhembi Morumbi). Reúne base
         sólida em Cloud (AWS validada até 2028, Azure e Google Cloud), fundamentos de cibersegurança
         (SC-900, Cisco Network Defense & Endpoint Security), testes/QA e documentação técnica, além
@@ -35,8 +35,9 @@ cv:
         start_date: 2021-05
         end_date: present
         highlights:
-          - Manutenção e monitoramento de servidores Linux e Windows e implantação de pipelines de CI/CD com GitLab Runner.
-          - Adoção de boas práticas de versionamento (Git/GitLab), documentação técnica, mapeamento de processos e melhoria contínua de confiabilidade operacional.
+          - Administração e monitoramento de servidores Linux e Windows, com operação de stacks de monitoramento e gerenciamento de backups.
+          - Implantação e manutenção de serviços self-hosted, deploy de novas versões de ativos de software e automação de pipelines de CI/CD (GitLab Runner).
+          - Versionamento de código (Git/GitLab), documentação técnica, mapeamento de processos e melhoria contínua de confiabilidade operacional.
           - Execução e apoio a testes de software (unitários, manuais e regressivos) integrados ao fluxo de entrega (Scrum).
           - Desenvolvimento web (JavaScript, Node.js, HTML5, CSS3, Bootstrap, MongoDB, MySQL) e análise de dados em Python (pandas, numpy, matplotlib, nltk, K-Means, WordCloud).
           - Atuação complementar na frente educacional com suporte técnico a alunos e plataformas online de ensino.
