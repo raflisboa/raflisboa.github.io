@@ -6,7 +6,7 @@
 
 cv:
   name: Rafael Lisboa
-  headline: DevSecOps | DevOps & Infrastructure | Information Security
+  headline: DevSecOps | Infrastructure | Information Security
   location: Campinas, SP, Brazil
   email: rafael.lisboa0@gmail.com
   website: https://raflisboa.github.io/
@@ -19,9 +19,9 @@ cv:
   sections:
     summary:
       - >-
-        IT and Electronics professional with 20+ years of experience solving complex problems,
+        IT professional with a background in Electronics and 20+ years of experience solving complex problems,
         currently focused on **DevSecOps**, Linux/Windows infrastructure, CI/CD automation, and
-        Information Security. Works as a DevOps / Project Analyst at Facti and is pursuing a
+        Information Security. Works in DevSecOps (Project Analyst) at Facti and is pursuing a
         postgraduate specialization in Information Security (Anhembi Morumbi). Combines multi-cloud
         foundations (AWS valid through 2028, Azure, Google Cloud), cybersecurity credentials
         (SC-900, Cisco Network Defense & Endpoint Security), QA/testing, and technical documentation
@@ -34,8 +34,9 @@ cv:
         start_date: 2021-05
         end_date: present
         highlights:
-          - Maintain and monitor Linux and Windows servers and implement CI/CD pipelines using GitLab Runner.
-          - Apply version-control practices (Git/GitLab), technical documentation, process mapping, and continuous operational reliability improvements.
+          - Administer and monitor Linux and Windows servers, operating monitoring stacks and managing backups.
+          - Deploy and maintain self-hosted services, release new versions of software assets, and automate CI/CD pipelines (GitLab Runner).
+          - Manage source-code versioning (Git/GitLab), technical documentation, process mapping, and continuous operational reliability improvements.
           - Support unit, manual, and regression testing integrated into Agile/Scrum delivery workflows.
           - Built web applications (JavaScript, Node.js, HTML5, CSS3, Bootstrap, MongoDB, MySQL) and performed data analysis in Python (pandas, numpy, matplotlib, nltk, K-Means, WordCloud).
           - Supported distance-learning students and online education platforms.
