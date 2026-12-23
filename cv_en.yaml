@@ -2,7 +2,7 @@
 # Canonical website: https://raflisboa.github.io/
 # Target positioning: DevSecOps
 # Updated on 2026-12-23
-# PRIVACY: phone number, street address/ZIP, and birthdate are intentionally excluded.
+# PRIVACY: phone number, street address/ZIP, CPF, and birthdate are intentionally excluded.
 
 cv:
   name: Rafael Lisboa
@@ -24,9 +24,9 @@ cv:
         continuous monitoring of services and routines, continuous integration and continuous delivery automation,
         and Information Security. Currently works as a Project Analyst at Facti (highlighting DevSecOps) and is
         pursuing a postgraduate specialization in Information Security (Universidade Anhembi Morumbi). Combines
-        multi-cloud foundations (Amazon Web Services valid through 2028, Microsoft Azure, and Google Cloud),
-        cybersecurity credentials, quality assurance, and technical documentation with an industrial electronics
-        background in hardware and software validation and embedded systems.
+        multi-cloud foundations (Huawei ICT Academy, Amazon Web Services valid through 2028, Microsoft Azure,
+        and Google Cloud), cybersecurity credentials, quality assurance, and technical documentation with an
+        industrial electronics background in hardware and software validation and embedded systems.
 
     Experience:
       - company: Facti – Fundação de Apoio à Capacitação em Tecnologia da Informação
@@ -104,7 +104,8 @@ cv:
         start_date: 2006-01
         end_date: 2007-12
 
-    Certifications:
+    Key Certifications:
+      - bullet: "**Highlight — Cloud Solutions Architect - Huawei ICT Academy** — Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP, Bragança Paulista Campus), 40-hour extension course (2025-07, credential ID: 2ccb58b)"
       - bullet: "**Continuous Integration & Continuous Delivery (CI/CD)** — IBM / Coursera (2026-08)"
       - bullet: "**DevOps Essentials** — IBM / Coursera (2024-12)"
       - bullet: "**Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** — Microsoft (2023-04)"
@@ -118,15 +119,11 @@ cv:
       - bullet: "**Microsoft Certified: Azure AI Fundamentals (AI-900)** — Microsoft (2023-03)"
       - bullet: "**Perform Foundational Infrastructure Tasks in Google Cloud** — Google Cloud (LinkedIn)"
 
-    Skills:
-      - label: DevSecOps, Cloud and Security
-        details: Continuous Integration and Continuous Delivery (GitLab Runner), Linux (Ubuntu), Windows Server, Information Security, Server Updates, Monitoring Stacks, Backups, Self-hosted Services, Cybersecurity (Network Defense, Endpoint Security), Identity and Compliance (SC-900), Amazon Web Services, Microsoft Azure, Google Cloud, Git/GitLab, LLMOps
-      - label: Automation, Development and Data
-        details: Python, Flask, REST APIs, Shell Script, PowerShell, Batch Script, JavaScript, Node.js, C#, HTML5, CSS3, Bootstrap, SQL, MySQL, MongoDB, Visual Basic for Applications, Data Analysis (pandas, numpy, matplotlib, nltk, K-Means, WordCloud)
-      - label: Quality, Process and Governance
-        details: Software Testing (Unit, Manual, and Regression), Quality Assurance, Technical Documentation, Flowcharting and Process Modeling, Scrum and Agile Methodologies, ITIL
-      - label: Electronics and Hardware
-        details: Hardware and Software Validation, Embedded Firmware, Motherboard Failure Analysis, Arduino, Raspberry Pi
+    Technical Skills:
+      - bullet: "**DevSecOps, Cloud and Security:** Continuous Integration and Continuous Delivery (GitLab Runner), Linux (Ubuntu), Windows Server, Information Security, Server Updates, Monitoring Stacks, Backups, Self-hosted Services, Cybersecurity (Network Defense and Endpoint Security), Identity and Compliance (SC-900), Huawei Cloud, Amazon Web Services, Microsoft Azure, Google Cloud, Git/GitLab, and LLMOps."
+      - bullet: "**Automation, Development and Data:** Python, Flask, REST APIs, Shell Script, PowerShell, Batch Script, JavaScript, Node.js, C#, HTML5, CSS3, Bootstrap, SQL, MySQL, MongoDB, Visual Basic for Applications, and Data Analysis (pandas, numpy, matplotlib, nltk, K-Means, and WordCloud)."
+      - bullet: "**Quality, Process and Governance:** Software Testing (Unit, Manual, and Regression), Quality Assurance, Technical Documentation, Flowcharting and Process Modeling, Scrum and Agile Methodologies, and ITIL."
+      - bullet: "**Electronics and Hardware:** Hardware and Software Validation, Embedded Firmware, Motherboard Failure Analysis, Arduino, and Raspberry Pi."
 
     Selected GitHub Projects:
       - name: raflisboa.github.io
