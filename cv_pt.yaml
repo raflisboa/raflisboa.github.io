@@ -22,7 +22,7 @@ cv:
         Profissional de Tecnologia da Informação, com background em Eletrônica e mais de 20 anos de experiência
         em resolução de problemas complexos, com foco atual em **DevSecOps**, infraestrutura Linux e Windows,
         monitoramento contínuo de serviços e rotinas, automação de integração e entrega contínua e Segurança
-        da Informação. Atualmente atua como Analista de Projetos na Facti (com destaque em DevSecOps) e cursa
+        da Informação. Atualmente atua como Analista de Projetos na Facti (com foco em DevSecOps) e cursa
         Pós-graduação Lato Sensu em Segurança da Informação (Universidade Anhembi Morumbi). Reúne base sólida em
         computação em nuvem (Huawei ICT Academy, AWS válida até 2028, Microsoft Azure e Google Cloud), fundamentos
         de cibersegurança, garantia da qualidade e documentação técnica, além de vivência industrial em homologação
@@ -30,17 +30,17 @@ cv:
 
     Experiência Profissional:
       - company: Facti – Fundação de Apoio à Capacitação em Tecnologia da Informação
-        position: Analista de Projetos (Destaque em DevSecOps)
+        position: Analista de Projetos (DevSecOps)
         location: Campinas, SP, Brasil
         start_date: 2021-05
         end_date: present
         highlights:
-          - "**DevSecOps — Monitoramento e Operação:** Administração e monitoramento contínuo de servidores Linux e Windows, serviços e rotinas operacionais, com operação de stacks de monitoramento e melhoria contínua de confiabilidade."
+          - "**DevSecOps — Infraestrutura e Monitoramento:** Administração de servidores Linux e Windows e monitoramento contínuo de serviços e rotinas com Prometheus e Grafana."
           - "**DevSecOps — Segurança da Informação e Infraestrutura:** Atualizações de componentes críticos do parque de servidores, manutenção preventiva de segurança, gerenciamento de backups e recuperação operacional."
-          - "**DevSecOps — Implantação e Automação:** Implantação e manutenção de serviços auto-hospedados (self-hosted), publicação de novas versões de ativos de software, versionamento de código-fonte (Git/GitLab) e automação de pipelines de integração e entrega contínua (CI/CD com GitLab Runner)."
+          - "**DevSecOps — Implantação e Automação:** Implantação e manutenção de serviços auto-hospedados (self-hosted), incluindo Metabase para análise de dados, publicação de novas versões de ativos de software, versionamento de código-fonte (Git/GitLab), automação de pipelines de integração e entrega contínua (CI/CD com GitLab Runner) com uso de Nuclei, SonarQube e DefectDojo para análise de código e segurança, e apoio de ferramentas de inteligência artificial (Claude Code, OpenAI Codex, Google Gemini e Antigravity)."
           - "**Garantia da Qualidade (QA):** Execução e apoio a testes de software unitários, manuais e regressivos, documentação técnica e mapeamento de processos integrados ao fluxo ágil (Scrum)."
           - "**Desenvolvimento Frontend:** Desenvolvimento de interfaces e aplicações web com JavaScript, Node.js, HTML5, CSS3 e Bootstrap, integração com bancos de dados (MongoDB e MySQL) e análise de dados em Python (pandas, numpy, matplotlib, nltk, K-Means e WordCloud)."
-          - "**Atuação Pedagógica:** Suporte técnico a alunos em cursos a distância e acompanhamento operacional de plataformas online de ensino."
+          - "**Atuação Pedagógica e Atendimento ao Usuário:** Atendimento e suporte técnico ao usuário, apoio a alunos em cursos a distância e operação de plataformas online de ensino."
 
       - company: SENAI — Serviço Nacional de Aprendizagem Industrial
         position: Instrutor de Formação Profissional (Formação Inicial e Continuada)
@@ -105,7 +105,7 @@ cv:
         end_date: 2007-12
 
     Principais Certificações:
-      - bullet: "**Destaque — Arquiteto de Soluções em Nuvem - Huawei ICT Academy** — Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP, Campus Bragança Paulista), curso de extensão de 40 horas (2025-07, credencial: 2ccb58b)"
+      - bullet: "**Arquiteto de Soluções em Nuvem - Huawei ICT Academy** — Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP, Campus Bragança Paulista), curso de extensão de 40 horas (2025-07, credencial: 2ccb58b)"
       - bullet: "**Continuous Integration & Continuous Delivery (CI/CD)** — IBM / Coursera (2026-08)"
       - bullet: "**DevOps Essentials** — IBM / Coursera (2024-12)"
       - bullet: "**Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** — Microsoft (2023-04)"
@@ -120,10 +120,11 @@ cv:
       - bullet: "**Perform Foundational Infrastructure Tasks in Google Cloud** — Google Cloud (LinkedIn)"
 
     Competências Técnicas:
-      - bullet: "**DevSecOps, Cloud e Segurança:** Integração e Entrega Contínua (GitLab Runner), Linux (Ubuntu), Windows Server, Segurança da Informação, Atualização de Servidores, Stacks de Monitoramento, Backups, Serviços Auto-hospedados, Cibersegurança (Network Defense e Endpoint Security), Identidade e Conformidade (SC-900), Huawei Cloud, Amazon Web Services, Microsoft Azure, Google Cloud, Git/GitLab e LLMOps."
-      - bullet: "**Automação, Desenvolvimento e Dados:** Python, Flask, APIs REST, Shell Script, PowerShell, Batch Script, JavaScript, Node.js, C#, HTML5, CSS3, Bootstrap, SQL, MySQL, MongoDB, Visual Basic for Applications e Análise de Dados (pandas, numpy, matplotlib, nltk, K-Means e WordCloud)."
-      - bullet: "**Qualidade, Processos e Governança:** Testes de Software (Unitário, Manual e Regressivo), Garantia da Qualidade, Documentação Técnica, Mapeamento de Processos, Scrum e Metodologias Ágeis e ITIL."
-      - bullet: "**Eletrônica e Hardware:** Homologação de Hardware e Software, Firmware e Sistemas Embarcados, Análise de Falhas em Placas-Mãe, Arduino e Raspberry Pi."
+      - bullet: "**DevSecOps, Monitoramento e Segurança:** Prometheus, Grafana, Nuclei, SonarQube, DefectDojo, GitLab Runner (integração e entrega contínua), Linux (Ubuntu), Windows Server, atualizações críticas de servidores, gerenciamento de backups, serviços auto-hospedados, Network Defense, Endpoint Security e SC-900."
+      - bullet: "**Computação em Nuvem e Inteligência Artificial Aplicada:** Huawei Cloud, Amazon Web Services, Microsoft Azure, Google Cloud, Claude Code, OpenAI Codex, Google Gemini, Antigravity e LLMOps."
+      - bullet: "**Desenvolvimento, Automação e Dados:** Python, Flask, APIs REST, Shell Script, PowerShell, Batch Script, JavaScript, Node.js, C#, HTML5, CSS3, Bootstrap, SQL, MySQL, MongoDB, Visual Basic for Applications, Metabase (auto-hospedado) e análise de dados em Python (pandas, numpy, matplotlib, nltk, K-Means e WordCloud)."
+      - bullet: "**Qualidade, Atendimento ao Usuário e Processos:** Testes de software (unitário, manual e regressivo), Garantia da Qualidade, atendimento e suporte ao usuário, documentação técnica, mapeamento de processos, Scrum e ITIL."
+      - bullet: "**Eletrônica e Hardware:** Homologação de hardware e software, firmware e sistemas embarcados, análise de falhas em placas-mãe, Arduino e Raspberry Pi."
 
     Projetos em Destaque no GitHub:
       - name: raflisboa.github.io
