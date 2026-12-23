@@ -1,4 +1,4 @@
-# Currículo Unificado — Opção C (Híbrido Leve)
+# Currículo Unificado
 
 Repositório pessoal para manter o currículo em uma **única fonte da verdade** (`cv_pt.yaml` e `cv_en.yaml`) e sincronizar LinkedIn, Indeed, Lattes, GitHub e site pessoal.
 
