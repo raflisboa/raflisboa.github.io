@@ -1,7 +1,7 @@
 # Single Source of Truth (EN) — RenderCV-compatible YAML (https://rendercv.com/)
 # Canonical website: https://raflisboa.github.io/
 # Target positioning: DevSecOps
-# Consolidated on 2026-12-22 from LinkedIn, Indeed, Lattes, Credly, GitHub, and personal sites.
+# Updated on 2026-12-23
 # PRIVACY: phone number, street address/ZIP, and birthdate are intentionally excluded.
 
 cv:
@@ -17,172 +17,145 @@ cv:
       username: raflisboa
 
   sections:
-    summary:
+    Summary:
       - >-
-        IT professional with a background in Electronics and 20+ years of experience solving complex problems,
-        currently focused on **DevSecOps**, Linux/Windows infrastructure, CI/CD automation, and
-        Information Security. Works in DevSecOps (Project Analyst) at Facti and is pursuing a
-        postgraduate specialization in Information Security (Anhembi Morumbi). Combines multi-cloud
-        foundations (AWS valid through 2028, Azure, Google Cloud), cybersecurity credentials
-        (SC-900, Cisco Network Defense & Endpoint Security), QA/testing, and technical documentation
-        with a deep industrial-electronics background in HW/SW validation and embedded systems.
+        Information Technology professional with a background in Electronics and over 20 years of experience
+        solving complex problems, currently focused on **DevSecOps**, Linux and Windows infrastructure,
+        continuous monitoring of services and routines, continuous integration and continuous delivery automation,
+        and Information Security. Currently works as a Project Analyst at Facti (highlighting DevSecOps) and is
+        pursuing a postgraduate specialization in Information Security (Universidade Anhembi Morumbi). Combines
+        multi-cloud foundations (Amazon Web Services valid through 2028, Microsoft Azure, and Google Cloud),
+        cybersecurity credentials, quality assurance, and technical documentation with an industrial electronics
+        background in hardware and software validation and embedded systems.
 
-    experience:
-      - company: Facti (Fundação de Apoio à Capacitação em Tecnologia da Informação)
-        position: Project Analyst (DevOps & Infrastructure)
+    Experience:
+      - company: Facti – Fundação de Apoio à Capacitação em Tecnologia da Informação
+        position: Project Analyst (DevSecOps Focus)
         location: Campinas, SP, Brazil
         start_date: 2021-05
         end_date: present
         highlights:
-          - Administer and monitor Linux and Windows servers, operating monitoring stacks and managing backups.
-          - Deploy and maintain self-hosted services, release new versions of software assets, and automate CI/CD pipelines (GitLab Runner).
-          - Manage source-code versioning (Git/GitLab), technical documentation, process mapping, and continuous operational reliability improvements.
-          - Support unit, manual, and regression testing integrated into Agile/Scrum delivery workflows.
-          - Built web applications (JavaScript, Node.js, HTML5, CSS3, Bootstrap, MongoDB, MySQL) and performed data analysis in Python (pandas, numpy, matplotlib, nltk, K-Means, WordCloud).
-          - Supported distance-learning students and online education platforms.
+          - "**DevSecOps — Monitoring and Operations:** Administration and continuous monitoring of Linux and Windows servers, services, and operational routines, operating monitoring stacks and driving reliability improvements."
+          - "**DevSecOps — Information Security and Infrastructure:** Updates of critical components across the server fleet, preventive security maintenance, backup management, and operational recovery."
+          - "**DevSecOps — Deployment and Automation:** Deployment and maintenance of self-hosted services, release of new software asset versions, source-code versioning (Git/GitLab), and continuous integration and continuous delivery pipelines (GitLab Runner)."
+          - "**Quality Assurance (QA):** Execution and support of unit, manual, and regression software testing, technical documentation, and process mapping integrated into Agile (Scrum) delivery workflows."
+          - "**Frontend Development:** Development of web interfaces and applications using JavaScript, Node.js, HTML5, CSS3, and Bootstrap, database integration (MongoDB and MySQL), and data analysis in Python (pandas, numpy, matplotlib, nltk, K-Means, and WordCloud)."
+          - "**Pedagogical Support:** Technical support for distance-learning students and operational support for online education platforms."
 
       - company: SENAI — National Service for Industrial Training
-        position: Vocational Training Instructor (FIC Courses)
+        position: Vocational Training Instructor (Continuing Education)
         location: Campinas, SP, Brazil
         start_date: 2022-07
         end_date: 2024-01
         highlights:
-          - Taught IT continuing-education (FIC) courses focused on Cloud Computing.
-          - Reached 100+ students across 10+ delivered classes (verified via Skillable badges on Credly, 2023).
+          - Taught Information Technology continuing-education courses focused on Cloud Computing.
+          - Reached more than 100 students across more than 10 delivered classes (verified via Skillable badges on Credly, 2023).
 
       - company: Foxconn PCEBG Electronics
         position: Systems Analyst — Engineering
         location: Jundiaí, SP, Brazil
-        start_date: 2018-06 # TODO: confirm 2018-06 (LinkedIn) vs 2018-07 (Indeed)
+        start_date: 2018-06
         end_date: 2021-03
         highlights:
-          - Developed software for hardware/software qualification focused on test automation, reliability, and version control.
+          - Developed software for hardware and software qualification focused on test automation, reliability, and version control.
           - Installed validation Jigs on production lines and managed embedded firmware programming and versioning.
-          - Led NPI activities, SOP documentation, statistical failure analysis, and equipment cost-reduction projects.
+          - Led new product introduction activities, standard operating procedure documentation, statistical failure analysis, and equipment cost-reduction projects.
 
       - company: Foxconn PCEBG Electronics
         position: Senior Repair Technician | Electronics Technician
         location: Jundiaí, SP, Brazil
         start_date: 2008-01
-        end_date: 2018-06 # TODO: confirm 2018-06 (LinkedIn) vs 2018-07 (Indeed)
+        end_date: 2018-06
         highlights:
-          - Diagnosed failed motherboards (desktop, notebook, server, workstation, and graphics cards) using oscilloscopes, multimeters, frequency counters, datasheets, and schematics.
-          - Compiled and analyzed customer/manufacturing failure data, KPIs, and root-cause reports feeding back into QA.
-          - Maintained Batch Script test routines; operated and trained teams on analysis tools (VRS - Versis, OSV+ Intel) and high-cost component testing.
-          - Performed on-site customer visits, RMA handling, technical documentation, training, and team leadership.
+          - Diagnosed failed motherboards (desktop, notebook, server, workstation, and graphics cards) using electronic instrumentation and schematics, producing performance indicators and root-cause failure reports.
+          - Edited Batch test scripts, operated analysis tools (VRS, Versis, and OSV+ Intel), maintained technical documentation, and trained electronics technicians.
 
-      - company: Foxconn PCEBG Electronics
-        position: Manufacturing Operator
-        location: Jundiaí, SP, Brazil
-        start_date: 2007-08
-        end_date: 2007-12
-        highlights:
-          - Executed functional (FCT/EBT) and in-circuit (ICT) tests on motherboards to ensure quality and reliability.
-
-      - company: Motorola Mobility
-        position: Manufacturing Operator
-        location: Jaguariúna, SP, Brazil
-        start_date: 2004-01
-        end_date: 2006-06
-        highlights:
-          - Assembled/disassembled mobile phones and performed functional tests and detailed visual inspections for QA.
-
-    education:
+    Education:
       - institution: Universidade Anhembi Morumbi
-        area: Information Security
-        degree: Postgraduate Specialization (Lato Sensu)
+        area: Postgraduate Specialization (Lato Sensu) in Information Security
         start_date: 2026-12
         end_date: 2027-07
         highlights:
           - In progress.
 
       - institution: Fatec Campinas
-        area: Information Technology Management
-        degree: Technologist Degree (Tecnólogo)
+        area: Technologist Degree in Information Technology Management
         location: Campinas, SP, Brazil
         start_date: 2017-01
         end_date: 2019-12
         highlights:
-          - "Senior Thesis (TCC): \"Crowdfunding x Electronic Games: an analysis of crowdfunding as an economic alternative for games in Brazil.\" Advisor: Pedro Domingos Antoniolli."
+          - "Senior Thesis: \"Crowdfunding x Electronic Games: an analysis of crowdfunding as an economic alternative for games in Brazil.\" Advisor: Pedro Domingos Antoniolli."
 
       - institution: Instituto Federal de São Paulo — IFSP (Campinas Campus)
-        area: Systems Analysis and Development
-        degree: Undergraduate (incomplete)
+        area: Systems Analysis and Development (Undergraduate, incomplete / interrupted)
         location: Campinas, SP, Brazil
         start_date: 2013-01
-        end_date: 2015-12 # TODO: confirm 2015 (LinkedIn/Lattes) vs 2016-06 (Indeed)
+        end_date: 2016-06
 
       - institution: ESATEC Educacional
-        area: Electronics
-        degree: Technical Diploma
+        area: Technical Diploma in Electronics
         location: Campinas, SP, Brazil
         start_date: 2011-01
         end_date: 2012-12
 
       - institution: SENAI "Prof. Dr. Euryclides de Jesus Zerbini"
-        area: Electronics — Data Acquisition Systems
-        degree: Technical Diploma
+        area: Technical Diploma in Electronics — Data Acquisition Systems
         location: Campinas, SP, Brazil
         start_date: 2006-01
         end_date: 2007-12
 
-    certifications:
-      # Prioritized for DevSecOps (verified via Credly: https://www.credly.com/users/rafael-lisboa)
+    Certifications:
       - bullet: "**Continuous Integration & Continuous Delivery (CI/CD)** — IBM / Coursera (2026-08)"
       - bullet: "**DevOps Essentials** — IBM / Coursera (2024-12)"
       - bullet: "**Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** — Microsoft (2023-04)"
-      - bullet: "**Network Defense** (2025-04) & **Endpoint Security** (2024-09) — Cisco Networking Academy"
-      - bullet: "**AWS Certified Cloud Practitioner** — AWS (issued 2022-08, **valid through 2028-03**)"
-      - bullet: "**Microsoft Certified: Azure Fundamentals (AZ-900)** (2022-11), **Azure Data (DP-900)** (2023-02) & **Azure AI (AI-900)** (2023-03)"
-      - bullet: "**Perform Foundational Infrastructure Tasks in Google Cloud** — Google Cloud (per LinkedIn)" # TODO: verify date
-      - bullet: "**Cybersecurity Essentials** — Cisco (2023-09) | **AWS Cloud Quest: Cloud Practitioner** (2025-03)"
+      - bullet: "**Network Defense** — Cisco Networking Academy (2025-04)"
+      - bullet: "**Endpoint Security** — Cisco Networking Academy (2024-09)"
+      - bullet: "**Cybersecurity Essentials** — Cisco Networking Academy (2023-09)"
+      - bullet: "**AWS Certified Cloud Practitioner** — Amazon Web Services (issued 2022-08, **valid through 2028-03**)"
+      - bullet: "**AWS Cloud Quest: Cloud Practitioner** — Amazon Web Services (2025-03)"
+      - bullet: "**Microsoft Certified: Azure Fundamentals (AZ-900)** — Microsoft (2022-11)"
+      - bullet: "**Microsoft Certified: Azure Data Fundamentals (DP-900)** — Microsoft (2023-02)"
+      - bullet: "**Microsoft Certified: Azure AI Fundamentals (AI-900)** — Microsoft (2023-03)"
+      - bullet: "**Perform Foundational Infrastructure Tasks in Google Cloud** — Google Cloud (LinkedIn)"
 
-    skills:
-      - label: DevSecOps, Cloud & Security
-        details: CI/CD (GitLab Runner), Linux (Ubuntu), Windows Server, Information Security, Cybersecurity (Network Defense, Endpoint Security), Identity & Compliance (SC-900), AWS, Microsoft Azure, Google Cloud, Git/GitLab, LLMOps
-      - label: Automation, Development & Data
-        details: Python, Flask, REST APIs, Shell Script, PowerShell, Batch Script, JavaScript, Node.js, C#, HTML5, CSS3, SQL, MySQL, MongoDB, VBA, Data Analysis (pandas, numpy, matplotlib, nltk, K-Means)
-      - label: Quality, Process & Governance
-        details: Software Testing (Unit, Manual, Regression), QA, Technical Documentation, Flowcharting & Process Modeling, Scrum/Agile, ITIL
-      - label: Electronics & Hardware
-        details: HW/SW Validation, Embedded Firmware, Motherboard Failure Analysis, Arduino, Raspberry Pi
+    Skills:
+      - label: DevSecOps, Cloud and Security
+        details: Continuous Integration and Continuous Delivery (GitLab Runner), Linux (Ubuntu), Windows Server, Information Security, Server Updates, Monitoring Stacks, Backups, Self-hosted Services, Cybersecurity (Network Defense, Endpoint Security), Identity and Compliance (SC-900), Amazon Web Services, Microsoft Azure, Google Cloud, Git/GitLab, LLMOps
+      - label: Automation, Development and Data
+        details: Python, Flask, REST APIs, Shell Script, PowerShell, Batch Script, JavaScript, Node.js, C#, HTML5, CSS3, Bootstrap, SQL, MySQL, MongoDB, Visual Basic for Applications, Data Analysis (pandas, numpy, matplotlib, nltk, K-Means, WordCloud)
+      - label: Quality, Process and Governance
+        details: Software Testing (Unit, Manual, and Regression), Quality Assurance, Technical Documentation, Flowcharting and Process Modeling, Scrum and Agile Methodologies, ITIL
+      - label: Electronics and Hardware
+        details: Hardware and Software Validation, Embedded Firmware, Motherboard Failure Analysis, Arduino, Raspberry Pi
 
-    selected_projects:
-      - name: ci-cd-final-project
-        date: 2026-07
-        summary: "[CI/CD final project in Python](https://github.com/raflisboa/ci-cd-final-project)"
-        highlights:
-          - "TODO: add 1-line summary covering pipeline tools and quality/security checks."
-      - name: api-rest-aluno-1433
+    Selected GitHub Projects:
+      - name: raflisboa.github.io
         date: 2026-12
-        summary: "[Stateless REST API in Flask — Cloud Computing Lab 1](https://github.com/raflisboa/api-rest-aluno-1433)"
+        summary: "[Unified YAML curriculum vitae with automated PDF generation via GitHub Actions and RenderCV](https://github.com/raflisboa/raflisboa.github.io)"
       - name: lapPI
         date: 2025-05
         summary: "[Low-cost laptop prototype based on Raspberry Pi Zero W](https://github.com/raflisboa/lapPI)"
-      - name: grandeLista
-        date: 2023-02
-        summary: "[Curated list of software development resources](https://github.com/raflisboa/grandeLista)"
 
-    languages:
+    Languages:
       - label: Portuguese
         details: Native
       - label: English
-        details: "Intermediate / Professional Working (TODO: align TOEIC Bridge [LinkedIn] vs TOEFL ITP B1 [Indeed/sites])"
+        details: Intermediate (TOEFL ITP B1)
       - label: Spanish
         details: Elementary
 
-    links:
+    Public Links:
       - bullet: "Portfolio: https://raflisboa.github.io/"
       - bullet: "LinkedIn: https://www.linkedin.com/in/raflisboa/"
       - bullet: "GitHub: https://github.com/raflisboa"
       - bullet: "Credly: https://www.credly.com/users/rafael-lisboa"
-      - bullet: "Lattes: http://lattes.cnpq.br/1317910056605705"
+      - bullet: "Lattes: https://busca-cv-lattes.cnpq.br/curriculo/1317910056605705"
       - bullet: "Indeed: https://my.indeed.com/p/rafaela-mveerzi"
       - bullet: "Stack Overflow: https://stackoverflow.com/users/8920024/rafael-lisboa"
       - bullet: "DEV.to: https://dev.to/raflisboa"
 
 design:
-  theme: classic
+  theme: engineeringresumes
   page:
     size: a4
     top_margin: 1.4cm
