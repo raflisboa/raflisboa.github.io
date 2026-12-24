@@ -19,14 +19,7 @@ cv:
   sections:
     Resumo:
       - >-
-        Profissional de Tecnologia da Informação, com background em Eletrônica e mais de 20 anos de experiência
-        em resolução de problemas complexos, com foco atual em **DevSecOps**, infraestrutura Linux e Windows,
-        monitoramento contínuo de serviços e rotinas, automação de integração e entrega contínua e Segurança
-        da Informação. Atualmente atua como Analista de Projetos na Facti (com foco em DevSecOps) e cursa
-        Pós-graduação Lato Sensu em Segurança da Informação (Universidade Anhembi Morumbi). Reúne base sólida em
-        computação em nuvem (Huawei ICT Academy, AWS válida até 2028, Microsoft Azure e Google Cloud), fundamentos
-        de cibersegurança, garantia da qualidade e documentação técnica, além de vivência industrial em homologação
-        de hardware e software e sistemas embarcados.
+        Profissional de Tecnologia da Informação com base em Eletrônica e mais de 20 anos resolvendo problemas em ambientes industriais e de infraestrutura. Atua como Analista de Projetos na Facti em **DevSecOps**, mantendo servidores Linux e Windows, monitoramento com Prometheus e Grafana, pipelines de integração, entrega contínua e segurança (GitLab Runner, Nuclei, SonarQube e DefectDojo), atualizações críticas, backups e serviços auto-hospedados (incluindo Metabase). Cursa Pós-graduação em Segurança da Informação (Universidade Anhembi Morumbi) e reúne certificações em nuvem e cibersegurança (Huawei ICT Academy, AWS válida até 2028, Microsoft Azure, Google Cloud, SC-900 e Cisco), aliadas à vivência em garantia da qualidade, atendimento ao usuário e documentação técnica.
 
     Experiência Profissional:
       - company: Facti – Fundação de Apoio à Capacitação em Tecnologia da Informação
