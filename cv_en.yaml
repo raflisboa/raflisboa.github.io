@@ -19,14 +19,7 @@ cv:
   sections:
     Summary:
       - >-
-        Information Technology professional with a background in Electronics and over 20 years of experience
-        solving complex problems, currently focused on **DevSecOps**, Linux and Windows infrastructure,
-        continuous monitoring of services and routines, continuous integration and continuous delivery automation,
-        and Information Security. Currently works as a Project Analyst at Facti (focused on DevSecOps) and is
-        pursuing a postgraduate specialization in Information Security (Universidade Anhembi Morumbi). Combines
-        multi-cloud foundations (Huawei ICT Academy, Amazon Web Services valid through 2028, Microsoft Azure,
-        and Google Cloud), cybersecurity credentials, quality assurance, and technical documentation with an
-        industrial electronics background in hardware and software validation and embedded systems.
+        Information Technology professional with an Electronics background and over 20 years solving problems across industrial and infrastructure environments. Works as a Project Analyst at Facti in **DevSecOps**, maintaining Linux and Windows servers, monitoring with Prometheus and Grafana, continuous integration, delivery, and security pipelines (GitLab Runner, Nuclei, SonarQube, and DefectDojo), critical updates, backups, and self-hosted services (including Metabase). Pursuing a postgraduate specialization in Information Security (Universidade Anhembi Morumbi) and holding cloud and cybersecurity credentials (Huawei ICT Academy, AWS valid through 2028, Microsoft Azure, Google Cloud, SC-900, and Cisco), combined with experience in quality assurance, user support, and technical documentation.
 
     Experience:
       - company: Facti – Fundação de Apoio à Capacitação em Tecnologia da Informação
