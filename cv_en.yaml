@@ -19,7 +19,10 @@ cv:
   sections:
     Summary:
       - >-
-        Information Technology professional with an Electronics background and over 20 years solving problems across industrial and infrastructure environments. Works as a Project Analyst at Facti in **DevSecOps**, maintaining Linux and Windows servers, monitoring with Prometheus and Grafana, continuous integration, delivery, and security pipelines (GitLab Runner, Nuclei, SonarQube, and DefectDojo), critical updates, backups, and self-hosted services (including Metabase). Pursuing a postgraduate specialization in Information Security (Universidade Anhembi Morumbi) and holding cloud and cybersecurity credentials (Huawei ICT Academy, AWS valid through 2028, Microsoft Azure, Google Cloud, SC-900, and Cisco), combined with experience in quality assurance, user support, and technical documentation.
+        Information Technology professional focused on DevSecOps, information security, and infrastructure. Currently working as a Project Analyst at Facti, focused on the stability, automation, and protection of production environments.
+      - "**Current role at Facti:** management of continuous integration, continuous delivery, and security (CI/CD) pipelines; updates and deployments of versions, tools, and environments; security and hardening (static code analysis, continuous scanning, vulnerability management, and planning and execution of gray box pentesting in internal environments); observability, backup management, and Linux and Docker infrastructure operations, including databases."
+      - "**Previous role at Facti:** development and maintenance of features using JavaScript, Next.js, Node.js, and MongoDB (focused on frontend), as well as software testing and pedagogical and technical support."
+      - "**Education and certifications:** Technologist in Systems Analysis and Development (Fatec Campinas) and currently pursuing a postgraduate specialization in Information Security at Universidade Anhembi Morumbi. Cloud, DevOps, and security certifications and credentials from AWS, Microsoft (including SC-900 and Azure), Huawei ICT Academy, Google Cloud, Cisco, and Coursera."
 
     Experience:
       - company: Facti – Fundação de Apoio à Capacitação em Tecnologia da Informação
@@ -28,12 +31,18 @@ cv:
         start_date: 2021-05
         end_date: present
         highlights:
-          - "**DevSecOps — Infrastructure and Monitoring:** Administration of Linux and Windows servers and continuous monitoring of services and routines with Prometheus and Grafana."
-          - "**DevSecOps — Information Security and Infrastructure:** Updates of critical components across the server fleet, preventive security maintenance, backup management, and operational recovery."
-          - "**DevSecOps — Deployment and Automation:** Deployment and maintenance of self-hosted services, release of new software asset versions, source-code versioning (Git/GitLab), continuous integration and continuous delivery pipelines (GitLab Runner), Nuclei, SonarQube, and DefectDojo in code and security analysis pipelines, self-hosted Metabase for data analysis, and AI engineering tools (Claude Code, OpenAI Codex, Google Gemini, and Antigravity)."
-          - "**Quality Assurance (QA):** Execution and support of unit, manual, and regression software testing, technical documentation, and process mapping integrated into Agile (Scrum) delivery workflows."
-          - "**Frontend Development:** Development of web interfaces and applications using JavaScript, Node.js, HTML5, CSS3, and Bootstrap, database integration (MongoDB and MySQL), and data analysis in Python (pandas, numpy, matplotlib, nltk, K-Means, and WordCloud)."
-          - "**Pedagogical Support and User Support:** User support and technical assistance, support for distance-learning students, and operation of online education platforms."
+          - "**Current role — DevSecOps, Security, and Infrastructure:**"
+          - "Management of continuous integration, continuous delivery, and security pipelines (CI/CD with GitLab Runner), runner redistribution, and automation of code quality and testing routines."
+          - "Updates and deployments of versions, tools, and new production and staging environments, with host-by-host preventive maintenance, snapshots, and validated rollback procedures."
+          - "Security and continuous hardening with static analysis (SonarQube), continuous scanning and vulnerability management (Nuclei and DefectDojo), secrets and certificate management (HashiCorp Vault, Consul, and Let's Encrypt), RabbitMQ, and planning and execution of gray box pentesting in internal environments."
+          - "Observability and reliability with Prometheus, Grafana, Alertmanager, and Uptime Kuma, plus backup management, monthly restore testing, and automated alerts."
+          - "Management, monitoring, hardening, and upgrades of databases (such as MongoDB, including migration to a 3-node cluster with TLS and TDE within a few-minute maintenance window)."
+          - "Design and maintenance of an internal operational inventory to track servers, services, containers, versions, vulnerability advisories, TLS certificates, and onboarding."
+          - "Administration of Linux, Windows, and Docker servers, incident and user support, and maintenance of self-hosted services (including Metabase)."
+          - "**Previous role at Facti — Development, Testing, and Pedagogical Support:**"
+          - "Development and maintenance of web application features using JavaScript, Next.js, Node.js, and MongoDB (focused on frontend), along with automations and support for services such as Metabase."
+          - "Execution and support of functional, unit, regression, and automated tests (including Playwright), technical documentation, and process mapping in Agile (Scrum) workflows."
+          - "Pedagogical and technical support for distance-learning students and users, and operational support for online education platforms."
 
       - company: SENAI — National Service for Industrial Training
         position: Vocational Training Instructor (Continuing Education)
@@ -111,6 +120,8 @@ cv:
       - bullet: "**Microsoft Certified: Azure Data Fundamentals (DP-900)** — Microsoft (2023-02)"
       - bullet: "**Microsoft Certified: Azure AI Fundamentals (AI-900)** — Microsoft (2023-03)"
       - bullet: "**Perform Foundational Infrastructure Tasks in Google Cloud** — Google Cloud (LinkedIn)"
+      - bullet: "**Fortinet Certified Fundamentals Cybersecurity** — Fortinet (2023-08, expired 2025-08)"
+      - bullet: "**Fundamentos na Lei Geral de Proteção de Dados (LGPDF™)** — CertiProf (2022-08, expired 2024-08)"
 
     Technical Skills:
       - bullet: "**DevSecOps, Monitoring and Security:** Prometheus, Grafana, Nuclei, SonarQube, DefectDojo, GitLab Runner (continuous integration and continuous delivery), Linux (Ubuntu), Windows Server, critical server updates, backup management, self-hosted services, Network Defense, Endpoint Security, and SC-900."
