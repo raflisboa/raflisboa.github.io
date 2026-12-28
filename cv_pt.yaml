@@ -19,7 +19,10 @@ cv:
   sections:
     Resumo:
       - >-
-        Profissional de Tecnologia da Informação com base em Eletrônica e mais de 20 anos resolvendo problemas em ambientes industriais e de infraestrutura. Atua como Analista de Projetos na Facti em **DevSecOps**, mantendo servidores Linux e Windows, monitoramento com Prometheus e Grafana, pipelines de integração, entrega contínua e segurança (GitLab Runner, Nuclei, SonarQube e DefectDojo), atualizações críticas, backups e serviços auto-hospedados (incluindo Metabase). Cursa Pós-graduação em Segurança da Informação (Universidade Anhembi Morumbi) e reúne certificações em nuvem e cibersegurança (Huawei ICT Academy, AWS válida até 2028, Microsoft Azure, Google Cloud, SC-900 e Cisco), aliadas à vivência em garantia da qualidade, atendimento ao usuário e documentação técnica.
+        Profissional de Tecnologia da Informação com atuação em DevSecOps, segurança da informação e infraestrutura. Atualmente, atua como Analista de Projetos na Facti, com foco na estabilidade, na automação e na proteção dos ambientes em produção.
+      - "**Atuação atual na Facti:** gerenciamento de pipelines de integração, entrega contínua e segurança (CI/CD); atualização e implantação de versões, ferramentas e ambientes; segurança e hardening (análise estática de código, varredura contínua, gestão de vulnerabilidades e planejamento e execução de pentest gray box em ambientes internos); observabilidade, gerenciamento de backups e sustentação de infraestrutura Linux e Docker, incluindo bancos de dados."
+      - "**Atuação anterior na própria Facti:** desenvolvimento e manutenção de funcionalidades com JavaScript, Next.js, Node.js e MongoDB (com foco em frontend), além de testes de software e apoio pedagógico e técnico."
+      - "**Formação e certificações:** tecnólogo em Análise e Desenvolvimento de Sistemas pela Fatec Campinas e, no momento, cursando a pós-graduação em Segurança da Informação na Universidade Anhembi Morumbi. Certificações e credenciais em nuvem, DevOps e segurança pela AWS, Microsoft (incluindo SC-900 e Azure), Huawei ICT Academy, Google Cloud, Cisco e Coursera."
 
     Experiência Profissional:
       - company: Facti – Fundação de Apoio à Capacitação em Tecnologia da Informação
@@ -28,12 +31,18 @@ cv:
         start_date: 2021-05
         end_date: present
         highlights:
-          - "**DevSecOps — Infraestrutura e Monitoramento:** Administração de servidores Linux e Windows e monitoramento contínuo de serviços e rotinas com Prometheus e Grafana."
-          - "**DevSecOps — Segurança da Informação e Infraestrutura:** Atualizações de componentes críticos do parque de servidores, manutenção preventiva de segurança, gerenciamento de backups e recuperação operacional."
-          - "**DevSecOps — Implantação e Automação:** Implantação e manutenção de serviços auto-hospedados (self-hosted), incluindo Metabase para análise de dados, publicação de novas versões de ativos de software, versionamento de código-fonte (Git/GitLab), automação de pipelines de integração e entrega contínua (CI/CD com GitLab Runner) com uso de Nuclei, SonarQube e DefectDojo para análise de código e segurança, e apoio de ferramentas de inteligência artificial (Claude Code, OpenAI Codex, Google Gemini e Antigravity)."
-          - "**Garantia da Qualidade (QA):** Execução e apoio a testes de software unitários, manuais e regressivos, documentação técnica e mapeamento de processos integrados ao fluxo ágil (Scrum)."
-          - "**Desenvolvimento Frontend:** Desenvolvimento de interfaces e aplicações web com JavaScript, Node.js, HTML5, CSS3 e Bootstrap, integração com bancos de dados (MongoDB e MySQL) e análise de dados em Python (pandas, numpy, matplotlib, nltk, K-Means e WordCloud)."
-          - "**Atuação Pedagógica e Atendimento ao Usuário:** Atendimento e suporte técnico ao usuário, apoio a alunos em cursos a distância e operação de plataformas online de ensino."
+          - "**Atuação atual — DevSecOps, Segurança e Infraestrutura:**"
+          - "Gerenciamento de pipelines de integração, entrega contínua e segurança (CI/CD com GitLab Runner), redistribuição de runners e automação de rotinas de qualidade de código e testes."
+          - "Atualização e implantação de versões, ferramentas e novos ambientes de produção e homologação, com manutenção preventiva host a host, snapshots e rollback validado."
+          - "Segurança e hardening contínuo com análise estática (SonarQube), varredura contínua e gestão de vulnerabilidades (Nuclei e DefectDojo), gestão de segredos e certificados (HashiCorp Vault, Consul e Let's Encrypt), RabbitMQ e planejamento e execução de pentest gray box em ambientes internos."
+          - "Observabilidade e confiabilidade com Prometheus, Grafana, Alertmanager e Uptime Kuma, além de gerenciamento de backups, testes mensais de restauração e alertas automatizados."
+          - "Gerenciamento, monitoramento, hardening e atualização de bancos de dados (como MongoDB, incluindo migração para cluster de 3 nós com TLS e TDE em janela de manutenção de poucos minutos)."
+          - "Concepção e manutenção de inventário operacional interno para controle de servidores, serviços, contêineres, versões, alertas de vulnerabilidade, certificados TLS e onboarding."
+          - "Administração de servidores Linux, Windows e Docker, suporte técnico a incidentes e manutenção de serviços auto-hospedados (incluindo Metabase)."
+          - "**Atuação anterior na própria Facti — Desenvolvimento, Testes e Apoio Pedagógico:**"
+          - "Desenvolvimento e manutenção de funcionalidades em aplicações web com JavaScript, Next.js, Node.js e MongoDB (com foco em frontend), além de automações e apoio em serviços como Metabase."
+          - "Execução e apoio a testes funcionais, unitários, regressivos e automatizados (incluindo Playwright), documentação técnica e mapeamento de processos em fluxo ágil (Scrum)."
+          - "Apoio pedagógico e técnico a alunos e usuários em cursos a distância e acompanhamento operacional de plataformas online de ensino."
 
       - company: SENAI — Serviço Nacional de Aprendizagem Industrial
         position: Instrutor de Formação Profissional (Formação Inicial e Continuada)
@@ -111,6 +120,8 @@ cv:
       - bullet: "**Microsoft Certified: Azure Data Fundamentals (DP-900)** — Microsoft (2023-02)"
       - bullet: "**Microsoft Certified: Azure AI Fundamentals (AI-900)** — Microsoft (2023-03)"
       - bullet: "**Perform Foundational Infrastructure Tasks in Google Cloud** — Google Cloud (LinkedIn)"
+      - bullet: "**Fortinet Certified Fundamentals Cybersecurity** — Fortinet (2023-08, expirada em 2025-08)"
+      - bullet: "**Fundamentos na Lei Geral de Proteção de Dados (LGPDF™)** — CertiProf (2022-08, expirada em 2024-08)"
 
     Competências Técnicas:
       - bullet: "**DevSecOps, Monitoramento e Segurança:** Prometheus, Grafana, Nuclei, SonarQube, DefectDojo, GitLab Runner (integração e entrega contínua), Linux (Ubuntu), Windows Server, atualizações críticas de servidores, gerenciamento de backups, serviços auto-hospedados, Network Defense, Endpoint Security e SC-900."
