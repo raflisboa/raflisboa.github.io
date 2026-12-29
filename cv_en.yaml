@@ -1,12 +1,12 @@
 # Single Source of Truth (EN) — RenderCV-compatible YAML (https://rendercv.com/)
 # Canonical website: https://raflisboa.github.io/
 # Target positioning: DevSecOps
-# Updated on 2026-12-23
+# Updated on 2026-12-28
 # PRIVACY: phone number, street address/ZIP, CPF, and birthdate are intentionally excluded.
 
 cv:
   name: Rafael Lisboa
-  headline: DevSecOps | Infrastructure | Information Security
+  headline: Project Analyst | DevSecOps & Information Security
   location: Campinas, SP, Brazil
   email: rafael.lisboa0@gmail.com
   website: https://raflisboa.github.io/
@@ -19,30 +19,31 @@ cv:
   sections:
     Summary:
       - >-
-        Information Technology professional focused on DevSecOps, information security, and infrastructure. Currently working as a Project Analyst at Facti, focused on the stability, automation, and protection of production environments.
-      - "**Current role at Facti:** management of continuous integration, continuous delivery, and security (CI/CD) pipelines; updates and deployments of versions, tools, and environments; security and hardening (static code analysis, continuous scanning, vulnerability management, and planning and execution of gray box pentesting in internal environments); observability, backup management, and Linux and Docker infrastructure operations, including databases."
-      - "**Previous role at Facti:** development and maintenance of features using JavaScript, Next.js, Node.js, and MongoDB (focused on frontend), as well as software testing and pedagogical and technical support."
-      - "**Education and certifications:** Technologist in Systems Analysis and Development (Fatec Campinas) and currently pursuing a postgraduate specialization in Information Security at Universidade Anhembi Morumbi. Cloud, DevOps, and security certifications and credentials from AWS, Microsoft (including SC-900 and Azure), Huawei ICT Academy, Google Cloud, Cisco, and Coursera."
+        Information Technology professional focused on DevSecOps, information security, and infrastructure. Currently working as a Project Analyst at Facti, focused on the stability, automation, and protection of virtualized staging, testing, and production environments (Linux and Windows servers).
 
     Experience:
       - company: Facti – Fundação de Apoio à Capacitação em Tecnologia da Informação
-        position: Project Analyst (DevSecOps)
+        position: Project Analyst — DevSecOps, Security, and Infrastructure
         location: Campinas, SP, Brazil
         start_date: 2021-05
         end_date: present
         highlights:
-          - "**Current role — DevSecOps, Security, and Infrastructure:**"
-          - "Management of continuous integration, continuous delivery, and security pipelines (CI/CD with GitLab Runner), runner redistribution, and automation of code quality and testing routines."
-          - "Updates and deployments of versions, tools, and new production and staging environments, with host-by-host preventive maintenance, snapshots, and validated rollback procedures."
-          - "Security and continuous hardening with static analysis (SonarQube), continuous scanning and vulnerability management (Nuclei and DefectDojo), secrets and certificate management (HashiCorp Vault, Consul, and Let's Encrypt), RabbitMQ, and planning and execution of gray box pentesting in internal environments."
-          - "Observability and reliability with Prometheus, Grafana, Alertmanager, and Uptime Kuma, plus backup management, monthly restore testing, and automated alerts."
-          - "Management, monitoring, hardening, and upgrades of databases (such as MongoDB, including migration to a 3-node cluster with TLS and TDE within a few-minute maintenance window)."
-          - "Design and maintenance of an internal operational inventory to track servers, services, containers, versions, vulnerability advisories, TLS certificates, and onboarding."
-          - "Administration of Linux, Windows, and Docker servers, incident and user support, and maintenance of self-hosted services (including Metabase)."
-          - "**Previous role at Facti — Development, Testing, and Pedagogical Support:**"
-          - "Development and maintenance of web application features using JavaScript, Next.js, Node.js, and MongoDB (focused on frontend), along with automations and support for services such as Metabase."
-          - "Execution and support of functional, unit, regression, and automated tests (including Playwright), technical documentation, and process mapping in Agile (Scrum) workflows."
-          - "Pedagogical and technical support for distance-learning students and users, and operational support for online education platforms."
+          - "**CI/CD & automation:** management of continuous integration, continuous delivery, and security pipelines (CI/CD with GitLab Runner), runner redistribution, and automation of code quality and testing routines."
+          - "**Environments & releases:** updates and deployments of versions, tools, and new virtualized production, staging, and testing environments, with host-by-host preventive maintenance, snapshots, and validated rollback procedures."
+          - "**Security & hardening:** static analysis (SonarQube), continuous scanning and vulnerability management (Nuclei and DefectDojo), secrets and certificate management (HashiCorp Vault, Consul, and Let's Encrypt), RabbitMQ, and planning and execution of gray box pentesting in internal environments."
+          - "**Observability & backups:** Prometheus, Grafana, Alertmanager, and Uptime Kuma, plus backup management, monthly restore testing, and automated alerts."
+          - "**Databases:** management, monitoring, hardening, and upgrades of databases (such as MongoDB, including migration to a 3-node cluster with TLS and TDE within a few-minute maintenance window)."
+          - "**Operational inventory:** design and maintenance of an internal operational inventory to track servers, services, containers, versions, vulnerability advisories, TLS certificates, and onboarding."
+          - "**Infrastructure & support:** administration of Linux, Windows, and Docker servers, incident and user support, and maintenance of self-hosted services (including Metabase)."
+
+      - company: Facti – Fundação de Apoio à Capacitação em Tecnologia da Informação
+        position: Previous role at Facti — Development, Testing, and Pedagogical Support
+        location: Campinas, SP, Brazil
+        date: Previous period
+        highlights:
+          - "**Web development:** creation and maintenance of features using JavaScript, Next.js, Node.js, and MongoDB (focused on frontend), along with automations and support for services such as Metabase."
+          - "**Testing & quality:** execution and support of functional, unit, regression, and automated tests (including Playwright), technical documentation, and process mapping in Agile (Scrum) workflows."
+          - "**Educational support:** pedagogical and technical support for distance-learning students and users, and operational support for an educational platform."
 
       - company: SENAI — National Service for Industrial Training
         position: Vocational Training Instructor (Continuing Education)
@@ -59,9 +60,9 @@ cv:
         start_date: 2018-06
         end_date: 2021-03
         highlights:
-          - Developed software for hardware and software qualification focused on test automation, reliability, and version control.
-          - Installed validation Jigs on production lines and managed embedded firmware programming and versioning.
-          - Led new product introduction activities, standard operating procedure documentation, statistical failure analysis, and equipment cost-reduction projects.
+          - Developed software for hardware and software qualification in Windows and Linux environments focused on test automation, reliability, and version control.
+          - Installed validation Jigs on production lines, coordinated line installations, and managed embedded firmware programming and versioning.
+          - Led new product introduction (NPI) activities, standard operating procedure documentation, spare parts inventory control and procurement, training of technicians and users, statistical failure analysis, tested hardware performance analysis, and equipment cost-reduction projects.
 
       - company: Foxconn PCEBG Electronics
         position: Senior Repair Technician | Electronics Technician
@@ -69,8 +70,8 @@ cv:
         start_date: 2008-01
         end_date: 2018-06
         highlights:
-          - Diagnosed failed motherboards (desktop, notebook, server, workstation, and graphics cards) using electronic instrumentation and schematics, producing performance indicators and root-cause failure reports.
-          - Edited Batch test scripts, operated analysis tools (VRS, Versis, and OSV+ Intel), maintained technical documentation, and trained electronics technicians.
+          - Diagnosed failed motherboards (desktop, notebook, server, workstation, and graphics cards) using oscilloscope, multimeter, frequency counter, datasheets, and electrical schematics, producing factory and customer KPI analyses, root-cause failure reports, and RMA process support.
+          - Worked in Windows environments, edited Batch test scripts, operated analysis tools (VRS, Versis, and OSV+ Intel), maintained technical documentation, and was responsible for training and leading electronics technicians.
 
     Education:
       - institution: Universidade Anhembi Morumbi
@@ -107,18 +108,26 @@ cv:
         end_date: 2007-12
 
     Key Certifications:
-      - bullet: "**Cloud Solutions Architect - Huawei ICT Academy** — Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP, Bragança Paulista Campus), 40-hour extension course (2025-07, credential ID: 2ccb58b)"
+      - bullet: "**Physical Red Teaming** — Packt (2026-11)"
+      - bullet: "**Cibersegurança: Segurança da Informação e Ataques Cibernéticos** — MBA USP/Esalq (2026-08)"
       - bullet: "**Continuous Integration & Continuous Delivery (CI/CD)** — IBM / Coursera (2026-08)"
-      - bullet: "**DevOps Essentials** — IBM / Coursera (2024-12)"
-      - bullet: "**Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** — Microsoft (2023-04)"
+      - bullet: "**Foundations of Cybersecurity** — Google / Coursera (2026-07)"
+      - bullet: "**Connect and Protect: Networks and Network Security** — Google / Coursera (2026-07)"
+      - bullet: "**Navega Seguro** — Coursera (2026-07)"
+      - bullet: "**Play It Safe: Manage Security Risks** — Google / Coursera (2026-06)"
+      - bullet: "**Assets, Threats, and Vulnerabilities** — Google / Coursera (2026-06)"
+      - bullet: "**AI Skills Fest 2026** — Microsoft (2026-06)"
+      - bullet: "**Cloud Solutions Architect - Huawei ICT Academy** — Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP, Bragança Paulista Campus), 40-hour extension course (2025-07, credential ID: 2ccb58b)"
       - bullet: "**Network Defense** — Cisco Networking Academy (2025-04)"
+      - bullet: "**AWS Cloud Quest: Cloud Practitioner** — Amazon Web Services (2025-03)"
+      - bullet: "**DevOps Essentials** — IBM / Coursera (2024-12)"
       - bullet: "**Endpoint Security** — Cisco Networking Academy (2024-09)"
       - bullet: "**Cybersecurity Essentials** — Cisco Networking Academy (2023-09)"
-      - bullet: "**AWS Certified Cloud Practitioner** — Amazon Web Services (issued 2022-08, **valid through 2028-03**)"
-      - bullet: "**AWS Cloud Quest: Cloud Practitioner** — Amazon Web Services (2025-03)"
-      - bullet: "**Microsoft Certified: Azure Fundamentals (AZ-900)** — Microsoft (2022-11)"
-      - bullet: "**Microsoft Certified: Azure Data Fundamentals (DP-900)** — Microsoft (2023-02)"
+      - bullet: "**Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** — Microsoft (2023-04)"
       - bullet: "**Microsoft Certified: Azure AI Fundamentals (AI-900)** — Microsoft (2023-03)"
+      - bullet: "**Microsoft Certified: Azure Data Fundamentals (DP-900)** — Microsoft (2023-02)"
+      - bullet: "**Microsoft Certified: Azure Fundamentals (AZ-900)** — Microsoft (2022-11)"
+      - bullet: "**AWS Certified Cloud Practitioner** — Amazon Web Services (issued 2022-08, **valid through 2028-03**)"
       - bullet: "**Perform Foundational Infrastructure Tasks in Google Cloud** — Google Cloud (LinkedIn)"
       - bullet: "**Fortinet Certified Fundamentals Cybersecurity** — Fortinet (2023-08, expired 2025-08)"
       - bullet: "**Fundamentos na Lei Geral de Proteção de Dados (LGPDF™)** — CertiProf (2022-08, expired 2024-08)"
