@@ -108,29 +108,20 @@ cv:
         end_date: 2007-12
 
     Principais Certificações:
-      - bullet: "**Physical Red Teaming** — Packt (2026-11)"
-      - bullet: "**Cibersegurança: Segurança da Informação e Ataques Cibernéticos** — MBA USP/Esalq (2026-08)"
-      - bullet: "**Continuous Integration & Continuous Delivery (CI/CD)** — IBM / Coursera (2026-08)"
-      - bullet: "**Foundations of Cybersecurity** — Google / Coursera (2026-07)"
-      - bullet: "**Connect and Protect: Networks and Network Security** — Google / Coursera (2026-07)"
-      - bullet: "**Navega Seguro** — Coursera (2026-07)"
-      - bullet: "**Play It Safe: Manage Security Risks** — Google / Coursera (2026-06)"
-      - bullet: "**Assets, Threats, and Vulnerabilities** — Google / Coursera (2026-06)"
-      - bullet: "**AI Skills Fest 2026** — Microsoft (2026-06)"
-      - bullet: "**Arquiteto de Soluções em Nuvem - Huawei ICT Academy** — Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP, Campus Bragança Paulista), curso de extensão de 40 horas (2025-07, credencial: 2ccb58b)"
-      - bullet: "**Network Defense** — Cisco Networking Academy (2025-04)"
-      - bullet: "**AWS Cloud Quest: Cloud Practitioner** — Amazon Web Services (2025-03)"
-      - bullet: "**DevOps Essentials** — IBM / Coursera (2024-12)"
-      - bullet: "**Endpoint Security** — Cisco Networking Academy (2024-09)"
-      - bullet: "**Cybersecurity Essentials** — Cisco Networking Academy (2023-09)"
-      - bullet: "**Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** — Microsoft (2023-04)"
-      - bullet: "**Microsoft Certified: Azure AI Fundamentals (AI-900)** — Microsoft (2023-03)"
-      - bullet: "**Microsoft Certified: Azure Data Fundamentals (DP-900)** — Microsoft (2023-02)"
-      - bullet: "**Microsoft Certified: Azure Fundamentals (AZ-900)** — Microsoft (2022-11)"
-      - bullet: "**AWS Certified Cloud Practitioner** — Amazon Web Services (emitida em 2022-08, **válida até 2028-03**)"
-      - bullet: "**Perform Foundational Infrastructure Tasks in Google Cloud** — Google Cloud (LinkedIn)"
-      - bullet: "**Fortinet Certified Fundamentals Cybersecurity** — Fortinet (2023-08, expirada em 2025-08)"
-      - bullet: "**Fundamentos na Lei Geral de Proteção de Dados (LGPDF™)** — CertiProf (2022-08, expirada em 2024-08)"
+      - label: Extensão (Huawei ICT Academy)
+        details: "Arquiteto de Soluções em Nuvem — IFSP Bragança Paulista (40h, 2025-07, credencial: 2ccb58b)"
+      - label: AWS
+        details: "AWS Certified Cloud Practitioner (emitida 2022-08, **válida até 2028-03**); AWS Cloud Quest: Cloud Practitioner (2025-03)"
+      - label: Microsoft
+        details: "SC-900 Security, Compliance, and Identity (2023-04); AI-900 Azure AI (2023-03); DP-900 Azure Data (2023-02); AZ-900 Azure (2022-11); AI Skills Fest 2026 (2026-06)"
+      - label: Cisco Networking Academy
+        details: "Network Defense (2025-04); Endpoint Security (2024-09); Cybersecurity Essentials (2023-09)"
+      - label: Google / Coursera
+        details: "Foundations of Cybersecurity (2026-07); Connect and Protect: Networks and Network Security (2026-07); Navega Seguro (2026-07); Play It Safe: Manage Security Risks (2026-06); Assets, Threats, and Vulnerabilities (2026-06); Perform Foundational Infrastructure Tasks in Google Cloud"
+      - label: IBM / Coursera e Outras
+        details: "Physical Red Teaming — Packt (2026-11); Cibersegurança: Segurança da Informação e Ataques Cibernéticos — MBA USP/Esalq (2026-08); CI/CD (2026-08); DevOps Essentials (2024-12)"
+      - label: Expiradas (histórico)
+        details: "Fortinet Certified Fundamentals Cybersecurity — Fortinet (2023-08, expirada 2025-08); Fundamentos na Lei Geral de Proteção de Dados / LGPDF™ — CertiProf (2022-08, expirada 2024-08)"
 
     Competências Técnicas:
       - bullet: "**DevSecOps, Monitoramento e Segurança:** Prometheus, Grafana, Nuclei, SonarQube, DefectDojo, GitLab Runner (integração e entrega contínua), Linux (Ubuntu), Windows Server, atualizações críticas de servidores, gerenciamento de backups, serviços auto-hospedados, Network Defense, Endpoint Security e SC-900."
@@ -169,10 +160,24 @@ design:
   theme: engineeringresumes
   page:
     size: a4
-    top_margin: 1.4cm
-    bottom_margin: 1.4cm
-    left_margin: 1.4cm
-    right_margin: 1.4cm
+    top_margin: 1.15cm
+    bottom_margin: 1.15cm
+    left_margin: 1.2cm
+    right_margin: 1.2cm
+  typography:
+    font_family:
+      body: Lato
+      name: Lato
+      headline: Lato
+      connections: Lato
+      section_titles: Lato
+    font_size:
+      body: 9.2pt
+      name: 22pt
+      headline: 9.5pt
+      connections: 8.5pt
+      section_titles: 11.5pt
+    line_spacing: 0.52em
 
 locale:
   language: portuguese
